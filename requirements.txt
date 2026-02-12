@@ -1,0 +1,9 @@
+langgraph
+langchain
+streamlit
+google-genai
+deepeval
+psycopg2-binary
+python-dotenv
+pandas
+pytest
